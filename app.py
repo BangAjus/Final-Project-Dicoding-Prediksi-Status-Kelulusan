@@ -91,10 +91,8 @@ if submit:
     with result_col:
         st.write("### Prediction Result:")
         # Adjust logic based on your model's classes (e.g., 0=Dropout, 1=Graduate)
-        if prediction[0] == 2:
+        if prediction[0] == 1:
             st.success("✨ **SUCCESS/GRADUATE**")
-        elif prediction[0] == 1:
-            st.success("✨ **ENROLLED/IN PROGRESS**")
         else:
             st.error("⚠️ **DROPOUT/AT RISK**")
             
